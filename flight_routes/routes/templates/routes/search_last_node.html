@@ -1,0 +1,11 @@
+<h2>Find Last Reachable Airport</h2>
+
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Search</button>
+</form>
+
+{% if result %}
+    <p><b>Last reachable airport:</b> {{ result.airport_code }}</p>
+{% endif %}

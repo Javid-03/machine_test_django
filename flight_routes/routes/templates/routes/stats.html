@@ -1,0 +1,13 @@
+<h2>Airport Stats</h2>
+
+<p><b>Longest Duration:</b>
+{% if longest %}
+    {{ longest.airport_code }} ({{ longest.duration }})
+{% endif %}
+</p>
+
+<p><b>Shortest Duration:</b>
+{% if shortest %}
+    {{ shortest.airport_code }} ({{ shortest.duration }})
+{% endif %}
+</p>
